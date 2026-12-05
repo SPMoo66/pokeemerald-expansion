@@ -1,0 +1,12 @@
+const SAKURA_BATTLE04 = 1
+
+mapscripts CaveOfOrigin_1F_MapScripts {
+	MAP_SCRIPT_ON_TRANSITION {
+		if (var(VAR_EMERALBODY_RIVAL_BATTLE_STATE) != 11 && var(VAR_EMERALBODY_RIVAL_BATTLE_STATE) != 18) {
+			setflag (FLAG_TEMP_1)
+		}
+		if (var(VAR_EMERALBODY_RIVAL) != 4 && var(VAR_EMERALBODY_RIVAL) != 5) {
+			setflag (FLAG_TEMP_1)
+		}
+	}
+}
